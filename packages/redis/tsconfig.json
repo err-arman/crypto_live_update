@@ -1,0 +1,3 @@
+{
+  "extends": "@live_crypto/config/tsconfig.base.json"
+}

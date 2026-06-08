@@ -1,0 +1,34 @@
+{
+  "name": "server",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsdown",
+    "check-types": "tsc -b",
+    "compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts --outfile server",
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run dist/index.mjs"
+  },
+  "dependencies": {
+    "@hono/trpc-server": "^0.4.0",
+    "@live_crypto/api": "workspace:*",
+    "@live_crypto/auth": "workspace:*",
+    "@live_crypto/db": "workspace:*",
+    "@live_crypto/env": "workspace:*",
+    "@live_crypto/redis": "workspace:*",
+    "@trpc/server": "catalog:",
+    "better-auth": "catalog:",
+    "cors": "^2.8.5",
+    "dotenv": "catalog:",
+    "express": "^5.1.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@live_crypto/config": "workspace:*",
+    "@types/bun": "catalog:",
+    "@types/cors": "^2.8.17",
+    "@types/express": "catalog:",
+    "tsdown": "^0.21.9",
+    "typescript": "catalog:"
+  }
+}
